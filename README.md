@@ -9,7 +9,7 @@ Aucune donnée ne quitte votre machine.
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-success)
-![GitHub stars](https://img.shields.io/github/stars/TON_PSEUDO/VyrnCord?style=social)
+![GitHub stars](https://img.shields.io/github/stars/vyrn404/VyrnCord?style=social)
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre%20le%20serveur-5865F2?logo=discord&logoColor=white)](https://discord.gg/4taZ2Hpt6h)
 
 ---
